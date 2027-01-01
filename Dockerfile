@@ -1,5 +1,5 @@
 # woptipng.py hangs on Python 3.14+, as it needs the "fork" multiprocessing start method.
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 RUN apt-get update >/dev/null && \
     apt-get upgrade -y >/dev/null && \
